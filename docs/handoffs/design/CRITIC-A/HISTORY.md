@@ -1,0 +1,3 @@
+# HISTORY — CRITIC-A
+
+[Log]

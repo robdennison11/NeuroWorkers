@@ -1,0 +1,14 @@
+---
+description: NeuroWorkers / NeuraWorkers multi-agent design and build coordination
+alwaysApply: true
+---
+
+# Worker team (portable)
+
+- Activation: `Be <WORKER>, check your inbox`
+- Read `NeuraWorkers/docs/handoffs/<WORKER>/INBOX.md` or `.../design/<WORKER>/INBOX.md`
+- Genesis: `open genesis` / `open improve` → BRAINSTORMER → EVOLVER (15 passes) → CONFIGURATOR
+- End every worker turn with exactly one `Next route: <WORKER>`
+- Do not use modal AskQuestion UI during unattended runs; plain text only
+
+Source: `NeuroWorkers/FULL-SYSTEM.md`, `NeuroWorkers/docs/design/IDEA-GENESIS-PIPELINE.md`

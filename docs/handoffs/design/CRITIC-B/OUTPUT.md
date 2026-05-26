@@ -1,0 +1,3 @@
+# OUTPUT — CRITIC-B
+
+[Results]

@@ -1,0 +1,3 @@
+# HISTORY — LEXIS
+
+[Log]
